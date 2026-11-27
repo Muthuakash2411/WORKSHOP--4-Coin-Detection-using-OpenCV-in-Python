@@ -170,7 +170,7 @@ The program displays the original image and the detected coin image with green c
 
 ### Original Image and Detected Coins
 
-![alt text](image.png))
+![alt text](image-2.png)
 
 ### Image Processing Stages
 
